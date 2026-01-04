@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Rewards Companion – Smart Redirect</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+  margin:0;
+  background:#0b0f1a;
+  font-family:Arial, sans-serif;
+  color:#fff;
+}
+.container {
+  max-width:480px;
+  margin:auto;
+  padding:20px;
+}
+.card {
+  background:#12172b;
+  border-radius:14px;
+  padding:20px;
+  margin-bottom:16px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+h1 {
+  text-align:center;
+  color:#4cafef;
+}
+p {
+  font-size:14px;
+  color:#cfcfcf;
+}
+button {
+  width:100%;
+  padding:14px;
+  margin-top:12px;
+  border:none;
+  border-radius:10px;
+  background:#4cafef;
+  font-weight:bold;
+  font-size:15px;
+  cursor:pointer;
+}
+.secondary {
+  background:#1f2745;
+}
+.small {
+  font-size:12px;
+  color:#9aa0c3;
+  margin-top:10px;
+}
+.footer {
+  text-align:center;
+  font-size:11px;
+  color:#777;
+  margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Rewards Companion</h1>
+<p style="text-align:center">
+Your safe helper for joining and managing retail rewards.
+</p>
+
+<div class="card">
+  <strong>What do you want to do?</strong>
+
+  <button onclick="goRegister()">Join a rewards programme</button>
+  <button class="secondary" onclick="goHelp()">Learn how it works</button>
+</div>
+
+<div class="card">
+  <strong>Why we redirect you</strong>
+  <p>
+    For your security, registration requires personal details.
+    This app never collects or stores sensitive information.
+  </p>
+  <p class="small">
+    You are always redirected to official, trusted platforms.
+  </p>
+</div>
+
+<div class="footer">
+  Independent tool • Not affiliated with any retailer
+</div>
+
+</div>
+
+<script>
+function goRegister() {
+  const choice = confirm(
+    "Registration happens only on official platforms.\n\n" +
+    "Press OK to continue to the official website.\n" +
+    "Press Cancel for in-store instructions."
+  );
+
+  if (choice) {
+    window.location.href = "https://www.tfg.co.za";
+  } else {
+    alert(
+      "Visit any TFG store (Foschini, Jet, Sportscene).\n" +
+      "Ask the cashier to join Rewards.\n" +
+      "Bring your ID."
+    );
+  }
+}
+
+function goHelp() {
+  alert(
+    "How Rewards Work:\n\n" +
+    "1. Register via official channels\n" +
+    "2. Use your number at checkout\n" +
+    "3. Receive vouchers via SMS\n" +
+    "4. Redeem before expiry\n\n" +
+    "Tip: Always keep voucher messages."
+  );
+}
+</script>
+
+</body>
+</html>
